@@ -7,7 +7,7 @@ Instalar o PHP na versão 8.0. Para windows:
 * https://windows.php.net/downloads/releases/php-8.0.30-nts-Win32-vs16-x64.zip
 
 
-Após instalar o VSCode faz-se necessário instalar os seguintes plugins para laravel.
+Após instalar o VSCode faz-se necessário instalar os seguintes plugins para dar suporte ao trabalho em projetos com laravel.
 > Name: Laravel Blade Snippets
 Id: onecentlin.laravel-blade
 Description: Laravel blade snippets and syntax highlight support
