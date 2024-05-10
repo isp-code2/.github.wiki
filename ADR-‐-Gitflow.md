@@ -53,8 +53,6 @@ Quando falamos sobre evolução das aplicações versionadas dentro do GIT e ent
 
 Para isso iremos utilizar o padrão semântico, que visa padronizar com prefixos cada uma das mensagens relacionadas as modificações realizadas.
 
-Os textos do commits devem ser em português sem acento
-O padrão de escrita deve ser: <type>[optional scope]: #<description>
-
+Os textos do commits devem ser em português sem acento. Podemos usar este artigo para saber mais sobre commits semanticos 
 https://github.com/iuricode/padroes-de-commits
 
