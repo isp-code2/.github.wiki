@@ -38,3 +38,23 @@ No servidor de produção deve se fazer executar um _git pull origin main_ para 
 ### Hotfix
 São branchs que serão geradas na existência de incidentes em produção, uma branch hotfix não deve ser gerado da branch develop e sim da branch release que esta aplicada em produção, após o a correção deve ser feita a mesclagem na branch release em questão, depois na master e por ultimo na develop, garantindo assim que a correção aplicada esteja disponível em todas as branchs.
 
+### Padrão de nomenclatura de branchs
+* Utilizar padrao kebbab-case
+* Para as branchs relacionadas as features, release, hotfix seguir exemplo abaixo:
+- branch principal -> main
+- branch de desenvolvimento -> develop
+- branch de funcionalidades -> feature/<nome-da-funcionalidade>
+- branch de entrega -> release/<nome-da-entrega>
+- branch de correção -> hotfix/<nome-do-bug>
+
+### Semantic Commits
+
+Quando falamos sobre evolução das aplicações versionadas dentro do GIT e entendimento de todo ciclo de vida, uma peça fundamental é a padronização dos "commits" com mensagens coerentes e claras sobre cada tomada de decisão realizada.
+
+Para isso iremos utilizar o padrão semântico, que visa padronizar com prefixos cada uma das mensagens relacionadas as modificações realizadas.
+
+Os textos do commits devem ser em português sem acento
+O padrão de escrita deve ser: <type>[optional scope]: #<description>
+
+https://github.com/iuricode/padroes-de-commits
+
