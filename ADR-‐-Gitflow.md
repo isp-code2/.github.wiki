@@ -15,3 +15,21 @@ Ainda podemos ter mais 3 branchs para auxiliar no desenvolvimento entre os membr
 * feature
 * release
 * hotfix
+
+### Feature
+São usadas para desenvolver novos recursos para o próximo lançamento. Ao iniciar o desenvolvimento de um recurso o seguinte processo deve acontecer:
+
+`Não esquecer de atualizar a branch develop antes de criar uma nova branch.`
+> git checkout -b feature/myfeature develop
+
+A essência de um branch feature é que ele existe enquanto o recurso estiver em desenvolvimento, mas eventualmente será mesclado novamente develop(para adicionar definitivamente o novo recurso ao próximo lançamento) ou descartado (no caso de um experimento decepcionante).
+
+Ao finalizar o processo, devem ser mesclado na develop, através do procedimento de Pull Request + Code Review (O desenvolvedor que abriu o PR não pode aprovar o próprio PR, alguém do time precisa realizar o Code Review aplicando as boas práticas das ADRs).
+
+### Release
+Preparam uma nova versão para lançamento em produção. Toda criação de release, é importante que se tenha o release-notes preparado para informar o que está sendo entregue.
+Uma branch de release deve-se originar da develop, com base no conjunto de feature que foi desenvolvido. Para criar uma branch release o seguinte processo deve acontecer:
+> git checkout -b release/nome-recurso develop
+
+Somente devem ser incluídos na versão os recursos desejados para o lançamento, recursos futuros para versões futuras não devem ser adicionadas na release.
+No repositório o processo de mesclagem da release para a branch main só deve ser realizada pelo **TechLead** ou **Gerente** do projeto, após o processo de validação em ambiente de homologação ser aprovado pela diretoria e demais interessdos.
