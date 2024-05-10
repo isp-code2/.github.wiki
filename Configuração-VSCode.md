@@ -1,0 +1,1 @@
+Aqui configuração dos plugins necessários para trabalhar nos projetos
