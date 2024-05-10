@@ -33,3 +33,8 @@ Uma branch de release deve-se originar da develop, com base no conjunto de featu
 
 Somente devem ser incluídos na versão os recursos desejados para o lançamento, recursos futuros para versões futuras não devem ser adicionadas na release.
 No repositório o processo de mesclagem da release para a branch main só deve ser realizada pelo **TechLead** ou **Gerente** do projeto, após o processo de validação em ambiente de homologação ser aprovado pela diretoria e demais interessdos.
+No servidor de produção deve se fazer executar um _git pull origin main_ para branch main no servidor de produção pelo **TechLead** ou **Gerente** do projeto aplicando a nova release.
+
+### Hotfix
+São branchs que serão geradas na existência de incidentes em produção, uma branch hotfix não deve ser gerado da branch develop e sim da branch release que esta aplicada em produção, após o a correção deve ser feita a mesclagem na branch release em questão, depois na master e por ultimo na develop, garantindo assim que a correção aplicada esteja disponível em todas as branchs.
+
